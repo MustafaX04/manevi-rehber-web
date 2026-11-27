@@ -1,0 +1,141 @@
+.widgets-container {
+  padding: 0 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.widget-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.widget-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.widget-icon {
+  font-size: 24px;
+}
+
+.widget-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.widget-subtitle {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.start-btn {
+  background: var(--accent-gold);
+  border: none;
+  color: #000;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 10px 20px;
+  border-radius: 24px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+}
+
+.chevron {
+  color: var(--text-secondary);
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Zikir Widget Banner */
+.zikir-widget-banner {
+  background: linear-gradient(135deg, #1b3d36 0%, #0d1e1a 100%);
+  border: 1px solid var(--card-border);
+  border-radius: 24px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.1s active;
+}
+
+.zikir-widget-banner:active {
+  transform: scale(0.98);
+}
+
+.zikir-circle-container {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.zikir-svg {
+  transform: rotate(-90deg);
+}
+
+.zikir-circle-bg {
+  fill: transparent;
+  stroke: rgba(255, 255, 255, 0.1);
+  stroke-width: 6;
+}
+
+.zikir-circle-progress {
+  fill: transparent;
+  stroke: var(--accent-gold);
+  stroke-width: 6;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.2s ease;
+}
+
+.counter-text {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.count {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.target {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.zikir-details {
+  flex: 1;
+}
+
+.zikir-tag {
+  font-size: 11px;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: 4px;
+}
+
+.zikir-name {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.zikir-meaning {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.3;
+}

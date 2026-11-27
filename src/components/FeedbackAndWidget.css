@@ -1,0 +1,65 @@
+/* FeedbackAndWidget.css */
+.feedback-widget-container {
+  padding: 0 16px 20px 16px;
+}
+
+.feedback-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.feedback-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  letter-spacing: 1px;
+}
+
+.feedback-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 10px 0 20px 0;
+}
+
+.feedback-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tag-group {
+  display: flex;
+  gap: 8px;
+}
+
+.tag-btn {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid transparent;
+  color: var(--text-secondary);
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.tag-btn.active {
+  background: rgba(229, 190, 107, 0.15);
+  color: var(--accent-gold);
+  border-color: var(--accent-gold);
+}
+
+.submit-btn {
+  background: var(--accent-gold);
+  border: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

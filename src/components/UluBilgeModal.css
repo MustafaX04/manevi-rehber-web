@@ -1,0 +1,200 @@
+.bilge-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1100;
+  padding: 12px;
+}
+
+.bilge-sheet {
+  width: 100%;
+  max-width: 430px;
+  max-height: 95vh;
+  overflow-y: auto;
+  border-radius: 34px;
+  background-color: #07110d;
+  color: #ffffff;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.88);
+  scrollbar-width: none;
+}
+
+.bilge-sheet::-webkit-scrollbar {
+  display: none;
+}
+
+/* Üst Sahne */
+.bilge-hero-scene {
+  position: relative;
+  height: 270px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 80% 22%, rgba(255, 224, 130, 0.28), transparent 45%),
+    radial-gradient(circle at 28% 58%, rgba(245, 178, 72, 0.22), transparent 50%),
+    linear-gradient(180deg, #162b4d 0%, #1d3547 48%, #10211b 82%, #07110d 100%);
+}
+
+.bilge-sky-glow {
+  position: absolute;
+  inset: 0;
+  background: repeating-radial-gradient(
+    circle at 68% 24%,
+    rgba(255, 255, 255, 0.05) 0px,
+    rgba(255, 255, 255, 0.05) 2px,
+    transparent 2px,
+    transparent 26px
+  );
+  opacity: 0.55;
+}
+
+.bilge-crescent {
+  position: absolute;
+  top: 24px;
+  right: 46px;
+  font-size: 36px;
+  color: #f4cf72;
+  filter: drop-shadow(0 0 12px rgba(244, 207, 114, 0.45));
+}
+
+.bilge-tree {
+  position: absolute;
+  top: 26px;
+  left: -10px;
+  font-size: 130px;
+  opacity: 0.45;
+  filter: sepia(0.35) brightness(0.75);
+}
+
+.bilge-character-wrap {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 24px;
+}
+
+.bilge-turban {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 30%, #2c5e63 0%, #142c2e 75%);
+  border: 1px solid rgba(229, 190, 107, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 56px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+}
+
+.bilge-lantern {
+  position: absolute;
+  left: 92px;
+  bottom: 34px;
+  font-size: 26px;
+  filter: drop-shadow(0 0 10px rgba(255, 190, 85, 0.85));
+}
+
+.bilge-hero-fade {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 75px;
+  background: linear-gradient(180deg, transparent 0%, #07110d 100%);
+  z-index: 3;
+}
+
+/* Gövde */
+.bilge-body {
+  padding: 4px 22px 24px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.bilge-title {
+  margin: 0 0 12px 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.18;
+  color: #ffffff;
+}
+
+.bilge-subtitle {
+  margin: 0 0 22px 0;
+  font-size: 15px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 350px;
+}
+
+.bilge-chat-card {
+  width: 100%;
+  background: #10211a;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 22px;
+  padding: 16px;
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.bilge-question-bubble {
+  display: inline-block;
+  background: #1b3328;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 13.5px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.bilge-answer-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.bilge-answer-text {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.48;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.bilge-disclaimer {
+  margin: 0 0 22px 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.56);
+  max-width: 320px;
+}
+
+.bilge-primary-btn {
+  width: 100%;
+  height: 54px;
+  border: none;
+  border-radius: 999px;
+  background: #dfb863;
+  color: #15120c;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 14px;
+}
+
+.bilge-skip-btn {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 6px 14px;
+  cursor: pointer;
+}

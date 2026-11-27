@@ -1,0 +1,130 @@
+.header-container {
+  padding: 16px;
+  background: linear-gradient(180deg, #1b322b 0%, var(--bg-color) 100%);
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.premium-btn {
+  background: rgba(229, 190, 107, 0.2);
+  color: var(--accent-gold);
+  border: 1px solid var(--accent-gold);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.top-right {
+  display: flex;
+  gap: 8px;
+}
+
+.profile-btn, .icon-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--text-primary);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* Takvim */
+.week-calendar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.day-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  z-index: 1;
+}
+
+.day-name {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.status-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  background-color: var(--bg-color);
+}
+
+.status-circle.completed {
+  background: var(--accent-gold);
+  border-color: var(--accent-gold);
+  color: #000;
+  font-weight: bold;
+}
+
+.status-circle.active {
+  background: var(--accent-gold);
+  box-shadow: 0 0 10px rgba(229, 190, 107, 0.6);
+  border-color: var(--accent-gold);
+}
+
+.day-date {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Tarih Hero */
+.date-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-top: 10px;
+}
+
+.date-text {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.big-number {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.month-year {
+  display: flex;
+  flex-direction: column;
+}
+
+.month {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.day-label {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.hero-illustration {
+  font-size: 48px;
+}
